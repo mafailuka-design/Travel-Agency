@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="output.css">
+     <!-- <script src="https://cdn.tailwindcss.com"></script> -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
 </head>
 <body class="bg-gray-100">
@@ -139,58 +140,103 @@
     </section>
 
     <!--Book Trip-->
-    <section>
-       <div class="flex gap-6 py-16 px-8 justify-center">
-         <div>
+    <section class="relative">
+        <div class="flex gap-30 py-16 pl-100">
+    
             <div>
-                <p class="text-gray-600 font-bold">Easy and Fast</p>
-                <h1 class="font-extrabold text-2xl py-2">Book Your Next Trip <br> In 3 Easy Steps</h1>  
-            </div>
-            <div class="flex gap-10 py-10">
-                <img src="/public/Group 7 (1).png" alt="">
                 <div>
-                    <h1 class="text-gray-700 font-extrabold text-xl">Choose Destination</h1>
-                    <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
+                 <p class="text-gray-600 font-bold">Easy and Fast</p>
+                    <h1 class="font-extrabold text-2xl py-2">Book Your Next Trip <br> In 3 Easy Steps</h1>
+                </div>
+                <div class="flex gap-10 py-6">
+                    <div>
+                        <img  src="/public/Group 7 (1).png" alt="">
+                    </div>
+                    <div>
+                        <h2 class="text-gray-700 font-extrabold text-xl">Choose Destination</h2>
+                        <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
+                    </div>
+                </div>
+                <div class="flex gap-10 py-4">
+                    <div>
+                        <img src="/public/Group 12 (1).png" alt="">
+                    </div>
+                    <div>
+                        <h2 class="text-gray-700 font-extrabold text-xl">Make Payment</h2>
+                        <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
+                    </div>
+                </div>
+                <div class="flex gap-10 py-4">
+                    <div>
+                        <img src="/public/Group 11 (1).png" alt="">
+                    </div>
+                    <div>
+                        <h2 class="text-gray-700 font-extrabold text-xl">Reach Airport on Selected Date</h2>
+                        <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
+                    </div>
                 </div>
             </div>
-            <div class="flex gap-10 py-10">
-                <img src="/public/Group 12 (1).png" alt="">
-                <div>
-                    <h1 class="text-gray-700 font-extrabold text-xl">Make Payment</h1>
-                    <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
+
+            <!-- Trip to Greece Card -->
+            <div class="pl-10 ">
+
+                <div class="bg-white shadow-2xl rounded-2xl p-6">
+                    <img src="/public/Rectangle 17.jpg" alt="Greece destination photo" class="rounded-xl w-full">
+                    <h2 class="py-2 font-extrabold text-lg">Trip To Greece</h2>
+                    <p class="text-gray-500 font-medium">14-29 June | by Robbin jo</p>
+                    <div class="flex gap-2 mt-2">
+                        <img src="/public/LEAF.png" alt="">
+                        <img src="/public/map icon.svg" alt="">
+                        <img src="/public/send.png" alt="">
+                    </div>
+                    <div class="flex items-center gap-2 mt-2">
+                        <img src="/public/building 1.png" alt="">
+                        <p class="text-gray-500 font-semibold">24 people going</p>
+                    </div>
                 </div>
             </div>
-            <div class="flex gap-10 py-10">
-                <img src="/public/Group 11 (1).png" alt="">
-                <div>
-                    <h1 class="text-gray-700 font-extrabold text-xl">Reach Airport on Selected Date</h1>
-                    <p class="text-gray-600">Lorem, ipsum dolor sit amet consectetur <br> adipisicing elit. Distinctio, temporibus itaque.</p>
-                </div>
-            </div>
-         </div>
-         <div class="bg-white shadow-2xl rounded-2xl">
-            <img src="/public/Rectangle 17.jpg" alt="">
-            <h1 class="py-80">Trip To Greece</h1>
-            <p class="text-gray-500 font-medium">14-29 June| by Robbin jo</p>
-            <div>
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </div>
-            <div class="flex">
-                <img src="" alt="">
-                <p class="text-gray-500 font-semibold">24 people going</p>
-            </div>
-         </div>
         </div>
-        <div class="bg-white shadow-2xl rounded-2xl flex">
-            <img src="/public/image 32.png" alt="">
+    </div>
+
+    
+    <!-- Ongoing Trip Card -->
+    <div class="bg-white shadow-2xl rounded-2xl flex gap-4 p-2 w-70 absolute z-10 left-301 top-65">
+        <div>
+            <img src="/public/image 32.png" alt="Ongoing trip thumbnail" class="rounded-xl">
+        </div>
+        <div class="w-full">
+            <p class="text-gray-500 text-sm">Ongoing</p>
+            <h2 class="font-extrabold text-lg">Trip to Rome</h2>
+            <p class="text-sm"><span class="text-purple-600 font-bold">40%</span> completed</p>
+            <input
+                type="range"
+                value="40"
+                class="w-full rounded-lg accent-purple-600"
+                id="trip-progress"
+            >
+        </div>
+    </div>
+
+    </section>
+
+    <!-- Testimonials -->
+    <section class="relative">
+        <div class="flex gap-100 pl-100 pt-20">
             <div>
-                <p>Ongoing</p>
-                <h1>Trip to come</h1>
-                <p><span class="text-purple-600">40%</span>  completed</p>
-                <input type="range" name="" id="">
+                <p class="text-gray-600 text-lg font-bold">Testimonials</p>
+                <h1 class="text-3xl font-extrabold font-serif pt-4">What people Say <br> About Us.</h1>
+                <img class="pt-16" src="/public/Group 61 (1).png" alt="">
             </div>
+            <div class="bg-white shadow-2xl rounded-2xl p-6 z-10">
+               <p class="text-gray-600 font-medium"> <q>On the windows talking painted pasture yet its <br> express parties use. Sure last upon the same as <br> knew next. Of beleived or diverted no</q></p>
+               <h1 class="text-xl text-gray-700 font-bold pt-6">Mike taylor</h1>
+               <p class="text-gray-600">Lahore, Pakistan</p>
+            </div>
+        </div>
+        <img class="absolute z-20 left-244 top-10" src="/public/man.png" alt="">
+        <div class="absolute left-266 top-35 z-0 bg-mauve-200 rounded-2xl pt-35 w-100 h-50 p-4  border-gray-400">
+            <h1 class="text-xl text-gray-700 font-bold">Chris Thomas</h1>
+            <p class="text-gray-600">CEO of Red Button</p>
         </div>
     </section>
 
